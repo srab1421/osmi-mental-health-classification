@@ -1,0 +1,7 @@
+# Model outputs are not tracked
+*.joblib
+*.npz
+modeling_results/
+results_supervisor/
+__pycache__/
+.ipynb_checkpoints/
