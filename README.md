@@ -49,8 +49,8 @@ The notebooks were run in Google Colab (Python 3.13), in the order below.
 
 Notes:
 
-- Notebooks 01–03 load their input through a Colab file-upload dialog. Notebook 01 expects the master file under the name used during the analysis (`OSMI_2016_2023_Harmonized_Master_PreCleaning نسخة التنظيف.csv`); rename the file or edit the path in its second cell.
-- Some comments and printed messages in notebooks 01–03 are in Arabic. The code and outputs are unchanged from the runs reported in the manuscript.
+- Notebooks 01–03 load their input through a Colab file-upload dialog. Upload the input file named in each notebook from `data/`; for example, notebook 01 reads `OSMI_2016_2023_Harmonized_Master_PreCleaning.csv`.
+- Some comments and printed messages in notebooks 01–03 are in Arabic. Apart from the input file name in notebook 01, the code and outputs are unchanged from the runs reported in the manuscript.
 
 Random seed 42 is used throughout. With the pinned package versions, refitting the selected pipelines reproduces the saved test predictions exactly.
 
