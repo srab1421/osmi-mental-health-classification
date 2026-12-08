@@ -1,0 +1,43 @@
+order,original_column,renamed_column
+1,survey_year,survey_year
+2,source_row_number,source_row_number
+3,Are you self-employed?,self_employed
+4,How many employees does your company or organization have?,company_size
+5,Is your employer primarily a tech company/organization?,current_employer_is_tech
+6,Is your primary role within your company related to tech/IT?,role_is_tech
+7,Does your employer provide mental health benefits as part of healthcare coverage?,current_mh_benefits
+8,Do you know the options for mental health care available under your employer-provided health coverage?,current_care_awareness
+9,"Has your employer ever formally discussed mental health (for example, as part of a wellness campaign or other official communication)?",current_mh_discussion
+10,Does your employer offer resources to learn more about mental health disorders and options for seeking help?,current_mh_resources
+11,Is your anonymity protected if you choose to take advantage of mental health or substance abuse treatment resources provided by your employer?,current_treatment_anonymity
+12,"If a mental health issue prompted you to request a medical leave from work, how easy or difficult would it be to ask for that leave?",medical_leave_ease
+13,Would you feel comfortable discussing a mental health issue with your direct supervisor(s)?,current_supervisor_mh_comfort
+14,Would you feel comfortable discussing a mental health issue with your coworkers?,current_coworker_mh_comfort
+15,"Overall, how much importance does your employer place on mental health?",current_employer_mh_importance
+16,Do you have previous employers?,has_previous_employers
+17,Have your previous employers provided mental health benefits?,previous_mh_benefits
+18,Were you aware of the options for mental health care provided by your previous employers?,previous_care_awareness
+19,Did your previous employers ever formally discuss mental health (as part of a wellness campaign or other official communication)?,previous_mh_discussion
+20,Did your previous employers provide resources to learn more about mental health disorders and how to seek help?,previous_mh_resources
+21,Was your anonymity protected if you chose to take advantage of mental health or substance abuse treatment resources with previous employers?,previous_treatment_anonymity
+22,Would you have been willing to discuss your mental health with your direct supervisor(s)?,previous_supervisor_mh_willingness
+23,Would you have been willing to discuss your mental health with your coworkers at previous employers?,previous_coworker_mh_willingness
+24,"Overall, how much importance did your previous employer place on mental health?",previous_employer_mh_importance
+25,Do you currently have a mental health disorder?,current_mh_disorder
+26,Have you ever been diagnosed with a mental health disorder?,ever_mh_diagnosed
+27,Have you had a mental health disorder in the past?,past_mh_disorder
+28,Have you ever sought treatment for a mental health disorder from a mental health professional?,treatment_sought
+29,Do you have a family history of mental illness?,family_mh_history
+30,"If you have a mental health disorder, how often do you feel that it interferes with your work when being treated effectively?",work_interference_treated
+31,"If you have a mental health disorder, how often do you feel that it interferes with your work when NOT being treated effectively (i.e., when you are experiencing symptoms)?",work_interference_untreated
+32,Have your observations of how another individual who discussed a mental health issue made you less likely to reveal a mental health issue yourself in your current workplace?,current_disclosure_discouraged
+33,How willing would you be to share with friends and family that you have a mental illness?,friends_family_disclosure
+34,Would you be willing to bring up a physical health issue with a potential employer in an interview?,interview_physical_health_willingness
+35,Would you bring up your mental health with a potential employer in an interview?,interview_mh_willingness
+36,Have you observed or experienced an unsupportive or badly handled response to a mental health issue in your current or previous workplace?,workplace_unsupportive_response
+37,What is your age?,age
+38,What is your gender?,gender
+39,What country do you live in?,residence_country
+40,What country do you work in?,work_country
+41,What US state or territory do you work in?,work_us_state
+42,"If they knew you suffered from a mental health disorder, how do you think that your team members/co-workers would react?",coworker_reaction
